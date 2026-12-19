@@ -8,7 +8,7 @@ DTCP-IP 対応レコーダー向けの再利用可能な Go フロントエン�
 - モジュール: `github.com/Thlon157-YuiChan/libaquo`
 - パッケージ名: `recorder`
 - Go: 1.27.4
-- 依存: `github.com/huin/goupnp`, `github.com/Thlon157-YuiChan/libdtcpip`（ローカル replace）
+- 依存: `github.com/huin/goupnp`, `github.com/Thlon157-YuiChan/libdtcpip` v0.1.0
 
 ## 構成
 
@@ -28,7 +28,8 @@ go vet ./...       # 静的解析
 go test ./...      # テストファイルはまだ存在しません
 ```
 
-ビルドには兄弟ディレクトリ `../libdtcpip` が必要です（`go.mod` の `replace`）。
+`libdtcpip` は公開モジュール (v0.1.0) から取得されます。ローカルの兄弟
+ディレクトリは不要です。
 
 ## 使い方
 
@@ -90,8 +91,8 @@ DTCP-IP の認証情報は libdtcpip の `DeviceStore` により
 
 ## 注意点
 
-- モジュールは `../libdtcpip` に `replace` 依存しているため、その兄弟
-  ディレクトリが必要です。
+- `libdtcpip` は公開モジュール (v0.1.0) から取得されます。`replace` ディレクティブは
+  不要です。
 - `StartStream` の `serverURL` 引数は未使用です（`_ = serverURL`）。ストリーム
   エンドポイントは `Recording.URL` に含まれます。
 - テストファイルはまだ存在しません。変更は `go build` / `go vet` で確認して

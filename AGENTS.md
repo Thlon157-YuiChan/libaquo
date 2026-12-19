@@ -10,7 +10,7 @@ name is `recorder` even though the module is `libaquo`.
 - Module: `github.com/Thlon157-YuiChan/libaquo`
 - Package: `recorder`
 - Go: 1.27 (go.mod declares 1.27.4)
-- Dependencies: `github.com/huin/goupnp`, `github.com/Thlon157-YuiChan/libdtcpip` (local replace)
+- Dependencies: `github.com/huin/goupnp`, `github.com/Thlon157-YuiChan/libdtcpip` v0.1.0
 
 ## Layout
 
@@ -30,8 +30,8 @@ go vet ./...       # static analysis
 go test ./...      # no test files exist yet
 ```
 
-Build requires the sibling checkout `../libdtcpip` (see `replace` in go.mod); the
-module will not resolve without it.
+Build/test as usual; `libdtcpip` is pulled from its published module (v0.1.0),
+no local checkout required.
 
 ## Architecture and data flow
 
@@ -72,8 +72,8 @@ are missing/invalid. SRM state is persisted to `srm.bin` in the same directory.
 
 ## Gotchas / non-obvious
 
-- Module depends on `../libdtcpip` via `replace`; builds/tests need that sibling
-  directory present.
+- `libdtcpip` is consumed from its published module (v0.1.0); no local checkout
+  or `replace` directive is needed.
 - `StartStream`'s `serverURL` parameter is unused (`_ = serverURL`); the
   recording's `URL` field carries the stream endpoint.
 - No test files exist; verify changes with `go build`/`go vet`.

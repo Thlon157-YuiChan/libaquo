@@ -1,3 +1,5 @@
+github.com/Thlon157-YuiChan/libdtcpip v0.1.0 h1:G3cIP2QJnegJVbza8haSjs9WYFTj4Bsa/Nn9cmvAlaw=
+github.com/Thlon157-YuiChan/libdtcpip v0.1.0/go.mod h1:R1g3b1xZrr+bX26ivKFWadJYeywUb7BTfH4rhk2B5Zg=
 github.com/huin/goupnp v1.3.1 h1:n8259zVoE4BU7dBCQEUlwZK1h0Z3pxZ58ov0xbJuIQU=
 github.com/huin/goupnp v1.3.1/go.mod h1:gnGPsThkYa7bFi/KWmEysQRf48l2dvR5bxr2OFckNX8=
 golang.org/x/sync v0.0.0-20210220032951-036812b2e83c h1:5KslGYwFpkhGh+Q16bwMP3cOontH8FOep7tGV86Y7SQ=
