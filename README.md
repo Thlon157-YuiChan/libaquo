@@ -89,6 +89,10 @@ DTCP-IP の認証情報は libdtcpip の `DeviceStore` により
 `StartStream` はこれらが無効・欠落していると失敗します。SRM 状態は同じ
 ディレクトリの `srm.bin` に保存されます。
 
+## ライセンス
+
+LGPL-3.0（`LICENSE` を参照）。`libdtcpip` (LGPL-3.0) に依存しています。
+
 ## 注意点
 
 - `libdtcpip` は公開モジュール (v0.1.0) から取得されます。`replace` ディレクティブは

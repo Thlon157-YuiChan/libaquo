@@ -10,6 +10,7 @@ name is `recorder` even though the module is `libaquo`.
 - Module: `github.com/Thlon157-YuiChan/libaquo`
 - Package: `recorder`
 - Go: 1.27 (go.mod declares 1.27.4)
+- License: LGPL-3.0 (see LICENSE)
 - Dependencies: `github.com/huin/goupnp`, `github.com/Thlon157-YuiChan/libdtcpip` v0.1.0
 
 ## Layout
